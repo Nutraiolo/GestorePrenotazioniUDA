@@ -1,0 +1,15 @@
+idPrenotazione,nomeSala,capienza,nomeDipendente,reparto,data,oraInizio,oraFine,oggetto,stato
+PRE-101234,Sala Riunioni Principale,30,Marco Verdi,Amministrazione,12/05/2026,09:00,11:00,Budget Q2,Confermata
+PRE-101235,Sala Riunioni Principale,30,Giulia Bianchi,Marketing,12/05/2026,11:30,13:30,Lancio nuovo prodotto,Confermata
+PRE-101236,Sala Trainig,20,Luca Rossi,HR,12/05/2026,14:00,16:00,Corso sicurezza obbligatorio,Confermata
+PRE-101237,Sala Executive,8,Anna Neri,Direzione,13/05/2026,10:00,11:30,Consiglio di amministrazione,Confermata
+PRE-101238,Sala A,15,Paolo Gialli,Sviluppo,13/05/2026,15:00,17:00,Code review sprint 5,Confermata
+PRE-101239,Sala B,12,Sara Ferri,Vendite,14/05/2026,09:30,10:30,Allineamento obiettivi commerciali,Confermata
+PRE-101240,Sala Conferenze,50,Marco Verdi,Amministrazione,14/05/2026,14:00,16:00,Assemblea dei dipendenti,In attesa
+PRE-101241,Sala A,15,Tommaso Blu,IT,14/05/2026,11:00,12:30,Migrazione server,Confermata
+PRE-101242,Sala Trainig,20,Luca Rossi,HR,15/05/2026,09:00,18:00,Corso di formazione new hire,Confermata
+PRE-101243,Sala Executive,8,Anna Neri,Direzione,15/05/2026,09:30,10:30,Colloquio direttore commerciale,Annullata
+PRE-101244,Sala Riunioni Principale,30,Giulia Bianchi,Marketing,15/05/2026,11:00,13:00,Brainstorming creativo,Confermata
+PRE-101245,Sala B,12,Sara Ferri,Vendite,16/05/2026,10:00,11:00,Report mensile,Confermata
+PRE-101246,Sala Conferenze,50,Paolo Gialli,Sviluppo,16/05/2026,14:00,16:00,Demo cliente importante,Confermata
+PRE-101247,Sala A,15,Luca Rossi,HR,16/05/2026,16:30,17:30,Colloquio candidato,In attesa
